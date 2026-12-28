@@ -1,0 +1,1 @@
+(name: Build APK, on: [push, workflow_dispatch]
